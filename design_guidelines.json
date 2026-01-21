@@ -1,0 +1,127 @@
+{
+  "identity": {
+    "name": "Client Bridge",
+    "persona": "E1: The Anti-AI Designer",
+    "tone": "Professional, Trustworthy, Efficient, Human-Centric",
+    "archetype": "The Swiss & High-Contrast (Modified for Trust)"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "tracking": "-0.02em",
+      "usage": "Use for all section headers, hero titles, and modal titles. Do not use Inter for headings."
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "tracking": "normal",
+      "usage": "Use for all paragraph text, inputs, and data tables."
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Use for transaction IDs, API keys, and code snippets."
+    }
+  },
+  "colors": {
+    "primary": {
+      "name": "Deep Navy",
+      "hex": "#0F172A",
+      "tailwind": "bg-slate-900",
+      "usage": "Primary buttons, active states, footer background."
+    },
+    "secondary": {
+      "name": "Electric Teal",
+      "hex": "#14B8A6",
+      "tailwind": "bg-teal-500",
+      "usage": "Call to actions (secondary), success states, progress bars."
+    },
+    "background": {
+      "main": "#F8FAFC",
+      "card": "#FFFFFF",
+      "sidebar": "#F1F5F9"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#64748B",
+      "muted": "#94A3B8"
+    },
+    "border": {
+      "default": "#E2E8F0",
+      "active": "#CBD5E1"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": "Use for sticky headers, modal overlays, and high-value cards (e.g., Escrow Status).",
+      "classes": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm"
+    },
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(15,23,42,0.08)]",
+      "hover": "shadow-[0_8px_24px_rgba(15,23,42,0.12)]",
+      "dropdown": "shadow-xl border border-slate-100"
+    },
+    "borders": {
+      "radius": "rounded-md",
+      "style": "border border-slate-200"
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "grid": "Tetris Grid (Mode A)",
+      "spacing": "Generous (py-20, gap-12)",
+      "container": "max-w-7xl mx-auto px-6"
+    },
+    "dashboard": {
+      "grid": "High Density Grid (Mode B)",
+      "spacing": "Compact (p-6, gap-4)",
+      "container": "w-full px-6 py-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-md px-6 py-2.5 font-medium transition-all active:scale-95",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-md px-6 py-2.5 font-medium transition-all active:scale-95",
+      "ghost": "text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-md px-4 py-2 transition-colors"
+    },
+    "cards": {
+      "base": "bg-white border border-slate-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow",
+      "interactive": "cursor-pointer hover:border-slate-300 hover:shadow-md transition-all group"
+    },
+    "inputs": {
+      "base": "flex h-10 w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.pexels.com/photos/6893891/pexels-photo-6893891.jpeg",
+      "alt": "Diverse group of professionals collaborating in a modern office",
+      "usage": "Main hero section background or split layout image"
+    },
+    "collaboration": {
+      "url": "https://images.pexels.com/photos/6238174/pexels-photo-6238174.jpeg",
+      "alt": "Team meeting and collaboration",
+      "usage": "Features section illustrating communication"
+    },
+    "workspace": {
+      "url": "https://images.pexels.com/photos/19238352/pexels-photo-19238352.jpeg",
+      "alt": "Minimalist workspace",
+      "usage": "Background for 'How it works' or 'Freelancer' section"
+    },
+    "freelancer_focus": {
+      "url": "https://images.pexels.com/photos/6894214/pexels-photo-6894214.jpeg",
+      "alt": "Focused freelancer working",
+      "usage": "Freelancer profile example or talent showcase"
+    }
+  },
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds; use solid colors or subtle noise textures.",
+    "Ensure all text has a contrast ratio of at least 4.5:1 against its background.",
+    "Use 'Manrope' for all headings to maintain brand identity.",
+    "All interactive elements must have a hover state and a focus state.",
+    "Use 'sonner' for all toast notifications.",
+    "Do not use native HTML select or date inputs; use Shadcn components.",
+    "Add 'data-testid' to all interactive elements for testing."
+  ],
+  "instructions_to_main_agent": "Follow these guidelines strictly. Prioritize the 'Professional Trust' aesthetic. Use the provided image URLs for the marketing pages. For the dashboard, focus on data density and clarity using the 'High Density Grid'. Ensure all components are responsive and accessible."
+}
